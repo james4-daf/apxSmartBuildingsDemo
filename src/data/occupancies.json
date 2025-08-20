@@ -1,0 +1,276 @@
+{
+  "occupancies": [
+    {
+      "id": "OCC001",
+      "name": "Sunset Mall",
+      "address": "1755 Wan Dr.",
+      "city": "Springfield",
+      "state": "IL",
+      "zip": "62701",
+      "type": "Commercial",
+      "businessName": "Sunset Mall Management",
+      "globalId": "GLB-SUNSET-001",
+      "parentId": null,
+      "children": [
+        {
+          "id": "OCC001-001",
+          "name": "Shop A",
+          "address": "1755 Wan Dr., Unit A",
+          "city": "Springfield",
+          "state": "IL",
+          "zip": "62701",
+          "type": "Retail",
+          "businessName": "Fashion Forward",
+          "globalId": "GLB-SHOP-A-001",
+          "parentId": "OCC001",
+          "children": []
+        },
+        {
+          "id": "OCC001-002",
+          "name": "Shop B",
+          "address": "1755 Wan Dr., Unit B",
+          "city": "Springfield",
+          "state": "IL",
+          "zip": "62701",
+          "type": "Retail",
+          "businessName": "Tech Haven",
+          "globalId": "GLB-SHOP-B-001",
+          "parentId": "OCC001",
+          "children": []
+        },
+        {
+          "id": "OCC001-003",
+          "name": "Shop C",
+          "address": "1755 Wan Dr., Unit C",
+          "city": "Springfield",
+          "state": "IL",
+          "zip": "62701",
+          "type": "Food",
+          "businessName": "Fresh Bites",
+          "globalId": "GLB-SHOP-C-001",
+          "parentId": "OCC001",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "OCC002",
+      "name": "Riverside Apartments",
+      "address": "1234 River Rd.",
+      "city": "Springfield",
+      "state": "IL",
+      "zip": "62702",
+      "type": "Residential",
+      "businessName": "Riverside Property Management",
+      "globalId": "GLB-RIVERSIDE-001",
+      "parentId": null,
+      "children": [
+        {
+          "id": "OCC002-101",
+          "name": "Unit 101",
+          "address": "1234 River Rd., Apt 101",
+          "city": "Springfield",
+          "state": "IL",
+          "zip": "62702",
+          "type": "Apartment",
+          "businessName": "Unit 101",
+          "globalId": "GLB-UNIT-101-001",
+          "parentId": "OCC002",
+          "children": []
+        },
+        {
+          "id": "OCC002-102",
+          "name": "Unit 102",
+          "address": "1234 River Rd., Apt 102",
+          "city": "Springfield",
+          "state": "IL",
+          "zip": "62702",
+          "type": "Apartment",
+          "businessName": "Unit 102",
+          "globalId": "GLB-UNIT-102-001",
+          "parentId": "OCC002",
+          "children": []
+        },
+        {
+          "id": "OCC002-103",
+          "name": "Unit 103",
+          "address": "1234 River Rd., Apt 103",
+          "city": "Springfield",
+          "state": "IL",
+          "zip": "62702",
+          "type": "Apartment",
+          "businessName": "Unit 103",
+          "globalId": "GLB-UNIT-103-001",
+          "parentId": "OCC002",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "OCC003",
+      "name": "Downtown Office Complex",
+      "address": "567 Main St.",
+      "city": "Springfield",
+      "state": "IL",
+      "zip": "62703",
+      "type": "Office",
+      "businessName": "Downtown Business Center",
+      "globalId": "GLB-DOWNTOWN-001",
+      "parentId": null,
+      "children": [
+        {
+          "id": "OCC003-201",
+          "name": "Suite 201",
+          "address": "567 Main St., Suite 201",
+          "city": "Springfield",
+          "state": "IL",
+          "zip": "62703",
+          "type": "Office",
+          "businessName": "Legal Associates LLC",
+          "globalId": "GLB-SUITE-201-001",
+          "parentId": "OCC003",
+          "children": []
+        },
+        {
+          "id": "OCC003-202",
+          "name": "Suite 202",
+          "address": "567 Main St., Suite 202",
+          "city": "Springfield",
+          "state": "IL",
+          "zip": "62703",
+          "type": "Office",
+          "businessName": "Tech Solutions Inc.",
+          "globalId": "GLB-SUITE-202-001",
+          "parentId": "OCC003",
+          "children": []
+        }
+      ]
+    }
+  ],
+  "activities": {
+    "preplans": [
+      {
+        "id": "PP001",
+        "occupancyId": "OCC001",
+        "title": "Annual Safety Review",
+        "status": "Completed",
+        "date": "2024-01-15",
+        "assignedTo": "John Smith",
+        "description": "Comprehensive safety assessment for entire mall complex"
+      },
+      {
+        "id": "PP002",
+        "occupancyId": "OCC002",
+        "title": "Fire Safety Inspection",
+        "status": "In Progress",
+        "date": "2024-01-20",
+        "assignedTo": "Sarah Johnson",
+        "description": "Fire safety systems review for apartment complex"
+      },
+      {
+        "id": "PP003",
+        "occupancyId": "OCC001-001",
+        "title": "Shop A Security Assessment",
+        "status": "Scheduled",
+        "date": "2024-01-25",
+        "assignedTo": "Mike Davis",
+        "description": "Security review for Fashion Forward store"
+      },
+      {
+        "id": "PP004",
+        "occupancyId": "OCC002-101",
+        "title": "Unit 101 Safety Check",
+        "status": "Completed",
+        "date": "2024-01-18",
+        "assignedTo": "Lisa Wilson",
+        "description": "Individual unit safety inspection"
+      }
+    ],
+    "inspections": [
+      {
+        "id": "INS001",
+        "occupancyId": "OCC001-001",
+        "title": "Shop A Safety Inspection",
+        "status": "Completed",
+        "date": "2024-01-10",
+        "inspector": "Mike Davis",
+        "score": 95,
+        "findings": "Minor issues with emergency lighting"
+      },
+      {
+        "id": "INS002",
+        "occupancyId": "OCC002-101",
+        "title": "Unit 101 Inspection",
+        "status": "Scheduled",
+        "date": "2024-01-25",
+        "inspector": "Lisa Wilson",
+        "score": null,
+        "findings": null
+      },
+      {
+        "id": "INS003",
+        "occupancyId": "OCC001-002",
+        "title": "Shop B Fire Safety",
+        "status": "Completed",
+        "date": "2024-01-12",
+        "inspector": "Tom Brown",
+        "score": 88,
+        "findings": "Fire extinguisher needs replacement"
+      },
+      {
+        "id": "INS004",
+        "occupancyId": "OCC003-201",
+        "title": "Suite 201 Safety Review",
+        "status": "Scheduled",
+        "date": "2024-01-28",
+        "inspector": "Sarah Johnson",
+        "score": null,
+        "findings": null
+      }
+    ],
+    "investigations": [
+      {
+        "id": "INV001",
+        "occupancyId": "OCC003",
+        "title": "Fire Alarm Investigation",
+        "status": "Open",
+        "date": "2024-01-18",
+        "investigator": "Tom Brown",
+        "priority": "High",
+        "description": "Investigation into false fire alarm activation"
+      },
+      {
+        "id": "INV002",
+        "occupancyId": "OCC001-003",
+        "title": "Kitchen Safety Incident",
+        "status": "Resolved",
+        "date": "2024-01-14",
+        "investigator": "Mike Davis",
+        "priority": "Medium",
+        "description": "Investigation of minor kitchen fire in Fresh Bites"
+      }
+    ],
+    "incidents": [
+      {
+        "id": "INC001",
+        "occupancyId": "OCC001",
+        "title": "Minor Fire Incident",
+        "status": "Resolved",
+        "date": "2024-01-12",
+        "reportedBy": "Security Guard",
+        "severity": "Low",
+        "description": "Small electrical fire in Shop B, quickly contained"
+      },
+      {
+        "id": "INC002",
+        "occupancyId": "OCC002-102",
+        "title": "Water Damage Report",
+        "status": "Open",
+        "date": "2024-01-19",
+        "reportedBy": "Tenant",
+        "severity": "Medium",
+        "description": "Water leak from upstairs unit causing damage"
+      }
+    ]
+  }
+}

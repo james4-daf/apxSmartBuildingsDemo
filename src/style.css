@@ -1,0 +1,238 @@
+/* APX Brand Typography */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&family=Raleway:wght@300;400;500;600;700&display=swap');
+
+/* APX Color Palette */
+:root {
+  --apx-orange: #EB4317;        /* Primary Orange */
+  --apx-red-orange: #D33718;    /* Reddish-Orange */
+  --apx-dark-gray: #33343D;     /* Dark Gray/Charcoal */
+  --apx-medium-gray: #636363;   /* Medium Gray */
+  --apx-light-gray: #919090;    /* Light Gray */
+  --apx-white: #FFFFFF;         /* White */
+}
+
+/* Base Typography */
+body {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--apx-dark-gray);
+  background-color: var(--apx-white);
+}
+
+/* Headers */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 600;
+  color: var(--apx-dark-gray);
+  margin-bottom: 0.5em;
+}
+
+h1 {
+  font-weight: 700;
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-weight: 600;
+  font-size: 2rem;
+}
+
+h3 {
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--apx-orange);
+  border-color: var(--apx-orange);
+  color: var(--apx-white);
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 600;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--apx-red-orange);
+  border-color: var(--apx-red-orange);
+}
+
+.btn-success {
+  background-color: var(--apx-dark-gray);
+  border-color: var(--apx-dark-gray);
+  color: var(--apx-white);
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 600;
+}
+
+.btn-success:hover,
+.btn-success:focus {
+  background-color: var(--apx-medium-gray);
+  border-color: var(--apx-medium-gray);
+}
+
+/* Panels */
+.panel-default {
+  border-color: var(--apx-light-gray);
+}
+
+.panel-default > .panel-heading {
+  background-color: var(--apx-light-gray);
+  border-color: var(--apx-light-gray);
+  color: var(--apx-white);
+}
+
+.panel-primary > .panel-heading {
+  background-color: var(--apx-orange);
+  border-color: var(--apx-orange);
+  color: var(--apx-white);
+}
+
+.panel-info > .panel-heading {
+  background-color: var(--apx-dark-gray);
+  border-color: var(--apx-dark-gray);
+  color: var(--apx-white);
+}
+
+.panel-success > .panel-heading {
+  background-color: var(--apx-medium-gray);
+  border-color: var(--apx-medium-gray);
+  color: var(--apx-white);
+}
+
+.panel-warning > .panel-heading {
+  background-color: var(--apx-red-orange);
+  border-color: var(--apx-red-orange);
+  color: var(--apx-white);
+}
+
+.panel-danger > .panel-heading {
+  background-color: var(--apx-red-orange);
+  border-color: var(--apx-red-orange);
+  color: var(--apx-white);
+}
+
+/* Navigation */
+.nav-tabs > li.active > a,
+.nav-tabs > li.active > a:hover,
+.nav-tabs > li.active > a:focus {
+  background-color: var(--apx-orange);
+  border-color: var(--apx-orange);
+  color: var(--apx-white);
+}
+
+.nav-tabs > li > a:hover {
+  border-color: var(--apx-light-gray);
+  color: var(--apx-orange);
+}
+
+/* Form Elements */
+.form-control:focus {
+  border-color: var(--apx-orange);
+  box-shadow: 0 0 5px rgba(235, 67, 23, 0.3);
+}
+
+/* Labels */
+.label-primary {
+  background-color: var(--apx-orange);
+}
+
+.label-success {
+  background-color: var(--apx-dark-gray);
+}
+
+.label-info {
+  background-color: var(--apx-medium-gray);
+}
+
+.label-warning {
+  background-color: var(--apx-red-orange);
+}
+
+.label-danger {
+  background-color: var(--apx-red-orange);
+}
+
+/* Page Header */
+.page-header {
+  border-bottom-color: var(--apx-orange);
+}
+
+.page-header h1 {
+  color: var(--apx-dark-gray);
+}
+
+.page-header small {
+  color: var(--apx-medium-gray);
+}
+
+/* Selection Summary */
+.selection-summary {
+  background: linear-gradient(135deg, rgba(235, 67, 23, 0.1) 0%, rgba(211, 55, 24, 0.1) 100%);
+  border-left-color: var(--apx-orange);
+}
+
+/* Activity Items */
+.activity-item {
+  border-color: var(--apx-light-gray);
+  background-color: rgba(145, 144, 144, 0.05);
+}
+
+.activity-item:hover {
+  border-color: var(--apx-orange);
+  box-shadow: 0 2px 8px rgba(235, 67, 23, 0.15);
+}
+
+/* Count Boxes */
+.count-box {
+  border-color: var(--apx-light-gray);
+  background-color: rgba(145, 144, 144, 0.05);
+}
+
+.count-number {
+  color: var(--apx-orange);
+}
+
+.count-label {
+  color: var(--apx-medium-gray);
+}
+
+/* Links */
+a {
+  color: var(--apx-orange);
+}
+
+a:hover,
+a:focus {
+  color: var(--apx-red-orange);
+}
+
+/* Text Colors */
+.text-muted {
+  color: var(--apx-medium-gray) !important;
+}
+
+.text-primary {
+  color: var(--apx-orange) !important;
+}
+
+/* Badges */
+.badge {
+  background-color: var(--apx-orange);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+  
+  h2 {
+    font-size: 1.75rem;
+  }
+  
+  h3 {
+    font-size: 1.25rem;
+  }
+}
